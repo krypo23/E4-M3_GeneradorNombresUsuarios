@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>E4-M3_Generador Nombres</title>
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-12 text-center">
+            <h1>"Generador de Nombres de Usuario"</h1>
+            <form id="formularioGenerador" onsubmit="generarNombreUsuario(event)">
+                <div class="d-flex flex-column align-items-center">
+                    <div class="mb-3 w-50">
+                        <label for="primerNombre" class="form-label d-block text-start">Primer Nombre:</label>
+                        <input type="text" class="form-control" id="primerNombre" name="primerNombre" required>
+                    </div>
+                    <div class="mb-3 w-50">
+                        <label for="apellido" class="form-label d-block text-start">Apellido</label>
+                        <input type="text" class="form-control" id="apellido" name="apellido" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-3 w-50">Generar nombre usuario</button>
+                </div>
+            </form>
+            <h3 class="mt-4">Nombre de usuario:</h3>
+            <p id="resultadoUsuario" class="fs-4 text-success fw-bold">...</p>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
